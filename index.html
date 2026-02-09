@@ -2,127 +2,675 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Feane | Restaurant</title>
+  <title>Feane Restaurant</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="css/style.css">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
 
   <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+   
+   <link rel="stylesheet" href="css/style.css">
+
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+   
+  </style>
 </head>
+
 <body>
 
-<!-- ===== NAVBAR ===== -->
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top feane-navbar">
   <div class="container">
     <a class="navbar-brand" href="#">Feane</a>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
       <span class="navbar-toggler-icon"></span>
     </button>
 
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Book Table</a></li>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#menu">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#book">Book Table</a>
+        </li>
       </ul>
-      <a href="#" class="btn btn-warning ms-lg-3">Order Online</a>
+
+      <!-- ICONS + BUTTON -->
+      <div class="d-flex align-items-center gap-3 nav-icons">
+        <i class="bi bi-person"></i>
+        <i class="bi bi-cart"></i>
+        <i class="bi bi-search"></i>
+        <a href="#" class="btn order-btn">Order Online</a>
+      </div>
     </div>
   </div>
 </nav>
 
-<!-- ===== HERO SECTION ===== -->
-<section class="hero">
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="navnav-link nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#book">Book Table</a></li>
+      </ul>
+
+      <div class="d-flex gap-3">
+        <i class="bi bi-search text-white"></i>
+        <i class="bi bi-cart text-white"></i>
+        <a class="btn btn-warning">Order Online</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-area">
   <div class="container">
-    <div class="row align-items-center">
-      <div class="col-lg-6 text-white">
+    <div class="hero-wrapper">
+
+      <!-- SLIDE TEXT 1 -->
+      <div class="hero-content slide slide1">
         <h1>Fast Food Restaurant</h1>
         <p>
-          A place where meals are prepared and served quickly, offering items like burgers, pizza, fries, and soft drinks. It focuses on speed, convenience, and affordable prices.
+          Doloremque, itaque aperiam facilis rerum, commodi, temporibus
+          sapiente ad mollitia laborum quam quisquam esse error unde.
         </p>
-        <a href="#" class="btn btn-warning">Order Now</a>
+        <a href="#" class="btn-order">Order Now</a>
+
+        <div class="hero-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
       </div>
+
+      <!-- SLIDE TEXT 2 -->
+      <div class="hero-content slide slide2">
+        <h1>Fast Food Restaurant</h1>
+        <p>
+          Tempora ex doloremque, labore, sunt repellat dolore,
+          iste magni quos nihil ducimus libero ipsam.
+        </p>
+        <a href="#" class="btn-order">Order Now</a>
+
+        <div class="hero-dots">
+          <span class="dot"></span>
+          <span class="dot active"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+
+      <!-- SLIDE TEXT 3 -->
+      <div class="hero-content slide slide3">
+        <h1>Fast Food Restaurant</h1>
+        <p>
+          Sapiente ad mollitia laborum quam quisquam esse error unde.
+        </p>
+        <a href="#" class="btn-order">Order Now</a>
+
+        <div class="hero-dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot active"></span>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- ===== OFFER SECTION ===== -->
-<section class="offers py-5">
+<!-- OFFERS -->
+<section class="py-5">
   <div class="container">
     <div class="row g-4">
+
+      <!-- TASTY THURSDAYS -->
       <div class="col-md-6">
-        <div class="offer-box d-flex align-items-center">
-          <img src="https://themewagon.github.io/feane/images/o1.jpg" alt="">
-          <div>
+        <div class="offer-box">
+          <img src="https://themewagon.github.io/feane/images/o1.jpg" alt="Tasty Thursdays" class="img-hover">
+
+          <div class="offer-content">
             <h5>Tasty Thursdays</h5>
-            <h3>20% <span>Off</span></h3>
-            <a href="#" class="btn btn-warning btn-sm">Order Now</a>
+            <h3>20% Off</h3>
+
+            <a href="#" class="offer-btn">
+              Order Now
+              <i class="bi bi-cart-fill"></i>
+            </a>
           </div>
         </div>
       </div>
 
+      <!-- PIZZA DAYS -->
       <div class="col-md-6">
-        <div class="offer-box d-flex align-items-center">
-          <img src="https://themewagon.github.io/feane/images/o2.jpg" alt="">
-          <div>
+        <div class="offer-box">
+          <img src="https://themewagon.github.io/feane/images/o2.jpg" alt="Pizza Days" class="img-hover">
+
+          <div class="offer-content">
             <h5>Pizza Days</h5>
-            <h3>15% <span>Off</span></h3>
-            <a href="#" class="btn btn-warning btn-sm">Order Now</a>
+            <h3>15% Off</h3>
+
+            <a href="#" class="offer-btn">
+              Order Now
+              <i class="bi bi-cart-fill"></i>
+            </a>
           </div>
         </div>
       </div>
+
     </div>
   </div>
 </section>
 
-<!-- ===== MENU SECTION ===== -->
-<section class="menu py-5">
+
+<!-- MENU -->
+<section id="menu" class="py-5">
   <div class="container">
-    <h2 class="text-center mb-5">Our Menu</h2>
+    
 
-    <div class="row g-4">
-      <div class="col-md-4">
-        <div class="menu-card text-center">
-          <img src="https://themewagon.github.io/feane/images/f1.png" alt="">
-          <h5>Delicious Pizza</h5>
-          <p>Veniam debitis quaerat officiis quasi cupiditate.</p>
-          <span>$20</span>
-        </div>
+    <h2 class="text-center mb-4" style="font-family:'Dancing Script', cursive;">
+      Our Menu
+    </h2>
+
+    <!-- FILTER MENU -->
+    <ul class="filters_menu mb-5">
+      <li class="active" data-filter="*">All</li>
+      <li data-filter=".burger">Burger</li>
+      <li data-filter=".pizza">Pizza</li>
+      <li data-filter=".pasta">Pasta</li>
+      <li data-filter=".fries">Fries</li>
+    </ul>
+
+    <!-- MENU GRID -->
+    <div class="row grid g-4">
+
+    
+      <!-- PASTA -->
+      <div class="col-md-4 col-sm-6 all pasta">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f4.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Delicious Pasta</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
       </div>
+    </div>
 
-      <div class="col-md-4">
-        <div class="menu-card text-center">
-          <img src="https://themewagon.github.io/feane/images/f2.png" alt="">
-          <h5>Delicious Burger</h5>
-          <p>Veniam debitis quaerat officiis quasi cupiditate.</p>
-          <span>$15</span>
-        </div>
+  </div>
+</div>
+
+
+      <!-- PASTA -->
+      <div class="col-md-4 col-sm-6 all pasta">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f9.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Delicious Pasta</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
       </div>
+    </div>
 
-      <div class="col-md-4">
-        <div class="menu-card text-center">
-          <img src="https://themewagon.github.io/feane/images/f3.png" alt="">
-          <h5>Delicious Pasta</h5>
-          <p>Veniam debitis quaerat officiis quasi cupiditate.</p>
-          <span>$18</span>
-        </div>
+  </div>
+</div>
+
+
+      <!-- FRIES -->
+       <div class="col-md-4 col-sm-6 all fries">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f5.png" alt ="French Fries" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>French Fries</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+       <!-- PIZZA -->
+      <div class="col-md-4 col-sm-6 all pizza">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f1.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Delicious Pizza</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+        <!-- PIZZA -->
+        <div class="col-md-4 col-sm-6 all pizza">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f3.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Delicious Pizza</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- PIZZA -->
+        <div class="col-md-4 col-sm-6 all pizza">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f6.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Delicious Pizza</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+ 
+<!-- BURGER -->
+       <div class="col-md-4 col-sm-6 all burger">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f2.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Delicious Burger</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      <!-- BURGER -->
+      <div class="col-md-4 col-sm-6 all burger">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f7.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Tasty Burger</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+       <!-- BURGER -->
+      <div class="col-md-4 col-sm-6 all burger">
+  <div class="menu-card">
+
+    <div class="img-box">
+      <img src="https://themewagon.github.io/feane/images/f8.png" alt="" class="img-hover">
+    </div>
+
+    <div class="detail-box">
+      <h5>Tasty Burger</h5>
+      <p>
+        Veniam debitis quaerat officiis quasi cupiditate quo,
+        quisquam velit, magnam voluptatem repellendus sed eaque
+      </p>
+
+      <div class="options">
+        <h6 class="price">$18</h6>
+        <a href="#" class="cart-btn">
+          <i class="bi bi-cart-fill"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about text-white py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img class="img-fluid" src="https://themewagon.github.io/feane/images/about-img.png">
+      </div>
+      <div class="col-md-6">
+        <h2>We Are Feane</h2>
+        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All</p>
+        <a class="btn btn-warning">Read More</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== FOOTER ===== -->
-<footer class="footer text-white text-center py-4">
-  <p class="mb-0">© 2026 Feane Restaurant. All Rights Reserved.</p>
-</footer>
+<!-- BOOK TABLE -->
+<section id="book" class="book-section">
+  <div class="container">
+    <h2 class="book-title">Book A Table</h2>
 
-<!-- Bootstrap JS -->
+    <div class="book-wrapper">
+      <!-- FORM -->
+      <form class="book-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="text" placeholder="Phone Number" required>
+        <input type="email" placeholder="Your Email" required>
+
+        <select required>
+          <option value="">How many persons?</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4+</option>
+        </select>
+
+        <input type="date" required>
+
+        <button type="submit">BOOK NOW</button>
+      </form>
+
+      <!-- MAP -->
+      <div class="map-box">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.949522481826!2d-74.009939!3d40.710803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a1810c7c8c1%3A0x8f6c5a4a6a5b5b5b!2sFulton%20St!5e0!3m2!1sen!2sin!4v1707139200000"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+<script>
+  $(window).on('load', function () {
+    var $grid = $('.grid').isotope({
+      itemSelector: '.all',
+      layoutMode: 'fitRows'
+    });
+
+    $('.filters_menu li').on('click', function () {
+      $('.filters_menu li').removeClass('active');
+      $(this).addClass('active');
+      $grid.isotope({ filter: $(this).attr('data-filter') });
+    });
+  });
+</script>
+
+<!-- TESTIMONIALS -->
+<section class="client_section py-5">
+  <div class="container">
+    <div class="heading_container text-center mb-5">
+      <h2 class="client-title">What Says Our Customers</h2>
+    </div>
+
+    <div id="clientCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active">
+          <div class="row g-4 justify-content-center">
+
+            <!-- CARD 1 -->
+            <div class="col-md-6">
+              <div class="client_box">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                  sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam
+                </p>
+                <h6>Moana Michell</h6>
+                <span>magna aliqua</span>
+              </div>
+
+              <div class="client_img-box">
+                <img src="https://themewagon.github.io/feane/images/client1.jpg" alt="">
+              </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-md-6">
+              <div class="client_box">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                  sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam
+                </p>
+                <h6>Mike Hamel</h6>
+                <span>magna aliqua</span>
+              </div>
+
+              <div class="client_img-box">
+                <img src="https://themewagon.github.io/feane/images/client2.jpg" alt="">
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="carousel-item">
+          <div class="row g-4 justify-content-center">
+
+            <div class="col-md-6">
+              <div class="client_box">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                  sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam
+                </p>
+                <h6>Moana Michell</h6>
+                <span>magna aliqua</span>
+              </div>
+
+              <div class="client_img-box">
+                <img src="https://themewagon.github.io/feane/images/client1.jpg" alt="">
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="client_box">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                  sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam
+                </p>
+                <h6>Mike Hamel</h6>
+                <span>magna aliqua</span>
+              </div>
+
+              <div class="client_img-box">
+                <img src="https://themewagon.github.io/feane/images/client2.jpg" alt="">
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CONTROLS -->
+      <div class="carousel_btn-box">
+        <button class="carousel-control-prev" type="button" data-bs-target="#clientCarousel" data-bs-slide="prev">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#clientCarousel" data-bs-slide="next">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="feane-footer">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- CONTACT US -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Contact Us</h4>
+        <p><i class="bi bi-geo-alt-fill"></i> Location</p>
+        <p><i class="bi bi-telephone-fill"></i> Call +01 1234567890</p>
+        <p><i class="bi bi-envelope-fill"></i> demo@gmail.com</p>
+      </div>
+
+      <!-- FEANE INFO -->
+      <div class="col-md-4 mb-4 text-center">
+        <h3 class="footer-logo">Feane</h3>
+        <p class="footer-text">
+          Necessary, making this the first true generator on the Internet.
+          It uses a dictionary of over 200 Latin words, combined with
+        </p>
+
+        <!-- SOCIAL ICONS -->
+        <div class="footer-social">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+
+      <!-- OPENING HOURS -->
+      <div class="col-md-4 mb-4 text-md-end text-center">
+        <h4 class="footer-title">Opening Hours</h4>
+        <p>Everyday</p>
+        <p>10.00 Am -10.00 Pm</p>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom text-center">
+      <p>© 2026 All Rights Reserved By Free Html Templates</p>
+      <p>© Distributed By ThemeWagon</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

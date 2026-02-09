@@ -1,5 +1,56 @@
 body {
+  margin-top: 70px;
   font-family: Arial, sans-serif;
+}
+/* FEANE NAVBAR */
+.feane-navbar {
+  background: transparent;
+  padding: 20px 0;
+}
+
+.navbar-brand {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-size: 16px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #fdb813 !important;
+}
+
+/* Icons */
+.nav-icons i {
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-icons i:hover {
+  color: #fdb813;
+}
+
+/* Order Button */
+.order-btn {
+  background: #fdb813;
+  color: #ffffff;
+  border-radius: 30px;
+  padding: 8px 25px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+}
+
+.order-btn:hover {
+  background: #e69c00;
+  color: #ffffff;
 }
 
 /* Navbar */
@@ -11,51 +62,590 @@ body {
   font-family: 'Dancing Script', cursive;
   font-size: 32px;
 }
+.nav-icon {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+}
 
-/* Hero Section */
-.hero {
+.nav-icon:hover {
+  color: #ffbe33;
+}
+
+
+/* Hero */
+/* HERO AREA */
+.hero-area {
   height: 100vh;
-  background: url('https://themewagon.github.io/feane/images/hero-bg.jpg') center/cover no-repeat;
+  background: url("https://themewagon.github.io/feane/images/hero-bg.jpg")
+    center/cover no-repeat;
   display: flex;
   align-items: center;
+  position: relative;
+  overflow: hidden;
 }
+
+/* WRAPPER */
+.hero-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* HERO TEXT */
+.hero-content {
+  max-width: 600px;
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+}
+
+/* FONT */
+.hero-content h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 60px;
+}
+
+/* BUTTON */
+.btn-order {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 35px;
+  background: #fbc531;
+  color: #000;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* DOTS */
+.hero-dots {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.hero-dots .dot {
+  width: 12px;
+  height: 12px;
+  background: #aaa;
+  border-radius: 50%;
+}
+
+.hero-dots .dot.active {
+  background: #fbc531;
+}
+
+/* SLIDE ANIMATION */
+.slide1 {
+  animation: slideText 12s infinite;
+}
+.slide2 {
+  animation: slideText 12s infinite;
+  animation-delay: 4s;
+}
+.slide3 {
+  animation: slideText 12s infinite;
+  animation-delay: 8s;
+}
+
+/* RIGHT → LEFT TEXT SLIDE */
+@keyframes slideText {
+  0% {
+    transform: translate(100%, -50%);
+    opacity: 0;
+  }
+  10% {
+    transform: translate(0, -50%);
+    opacity: 1;
+  }
+  30% {
+    transform: translate(0, -50%);
+    opacity: 1;
+  }
+  40% {
+    transform: translate(-100%, -50%);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-100%, -50%);
+    opacity: 0;
+  }
+}
+
+
 
 /* Offers */
 .offer-box {
   background: #222831;
-  color: #fff;
+  color: #ffffff;
+  border-radius: 15px;
   padding: 20px;
-  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .offer-box img {
   width: 120px;
-  margin-right: 20px;
+  border-radius: 50%;
 }
 
-.offer-box h3 span {
-  font-size: 18px;
+.offer-content h5 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 26px;
+  margin-bottom: 5px;
 }
 
-/* Menu */
-.menu-card {
-  background: #f1f2f3;
-  padding: 30px;
-  border-radius: 10px;
-}
-
-.menu-card img {
-  width: 150px;
+.offer-content h3 {
+  font-size: 34px;
+  font-weight: bold;
   margin-bottom: 15px;
 }
 
-.menu-card span {
-  font-size: 18px;
-  font-weight: bold;
-  color: #ffbe33;
+.offer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffbe33;
+  color: #ffffff;
+  padding: 8px 24px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
 }
 
-/* Footer */
-.footer {
+.offer-btn i {
+  font-size: 16px;
+}
+
+.offer-btn:hover {
+  background: #e69c00;
+  color: #ffffff;
+}
+
+
+.offer-box img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+/* Menu */
+/* MENU CARD - EXACT FEANE STYLE */
+.menu-card {
   background: #222831;
+  color: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* IMAGE SECTION */
+.menu-card .img-box {
+  background: #f1f2f3;
+  height: 180px;                 /* 🔥 key fix */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom-left-radius: 40px;
+}
+
+.menu-card .img-box img {
+  max-width: 140px;              /* 🔥 image size control */
+  max-height: 140px;
+  object-fit: contain;
+}
+
+/* TEXT SECTION */
+.menu-card .detail-box {
+  padding: 20px;
+  flex: 1;
+}
+
+.menu-card h5 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.menu-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* PRICE + CART */
+.menu-card .options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-card .price {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.menu-card .cart-btn {
+  width: 45px;
+  height: 45px;
+  background: #ffbe33;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.menu-card .cart-btn:hover {
+  background: #e69c00;
+}
+
+/* ===== MENU FILTER BUTTONS (FEANE STYLE) ===== */
+.filters_menu {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filters_menu li {
+  padding: 8px 25px;
+  cursor: pointer;
+  border-radius: 30px;
+  background: #f1f2f3;
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.filters_menu li:hover {
+  background: #222831;
+  color: #fff;
+}
+
+.filters_menu li.active {
+  background: #222831;
+  color: #fff;
+}
+
+
+
+
+/* About */
+.about {
+  background: #222831;
+}
+
+/* BOOK TABLE */
+.book-section {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.book-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+.book-wrapper {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* FORM */
+.book-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.book-form input,
+.book-form select {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+}
+
+.book-form input:focus,
+.book-form select:focus {
+  border-color: #fbb534;
+}
+
+.book-form button {
+  margin-top: 15px;
+  width: 180px;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #fbb534;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.book-form button:hover {
+  background: #e6a600;
+}
+
+/* MAP */
+.map-box {
+  flex: 1;
+  min-height: 420px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .book-wrapper {
+    flex-direction: column;
+  }
+
+  .map-box {
+    height: 350px;
+  }
+}
+
+/* TESTIMONIALS */
+.client-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 42px;
+}
+
+.client_box {
+  background: #222831;
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  min-height: 230px;
+}
+
+.client_box h6 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.client_box span {
+  font-size: 14px;
+  color: #dbdbdb;
+}
+
+/* IMAGE STYLE */
+.client_img-box {
+  position: relative;
+  width: 115px;
+  height: 115px;
+  margin-top: -50px;
+  margin-left: 30px;
+}
+
+.client_img-box img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 6px solid #ffbe33;
+  object-fit: cover;
+}
+
+/* SMALL TRIANGLE */
+.client_img-box::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid #ffbe33;
+}
+
+/* CONTROLS - EXACT FEANE STYLE */
+.carousel_btn-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 60px;   /* pushes arrows clearly to bottom */
+}
+
+.carousel_btn-box button {
+  position: static;   /* VERY IMPORTANT */
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #ffbe33;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  opacity: 1;
+}
+
+.carousel_btn-box button:hover {
+  background: #e69c00;
+}
+
+/* ===============================
+   RESPONSIVE TESTIMONIALS
+   =============================== */
+
+@media (max-width: 768px) {
+
+  /* Stack cards vertically */
+  .client_section .row.g-4 {
+    flex-direction: column;
+  }
+
+  /* Full width card */
+  .client_section .col-md-6 {
+    max-width: 100%;
+  }
+
+  /* Client box spacing */
+  .client_box {
+    padding: 25px;
+    min-height: auto;
+  }
+
+  /* Center image on mobile */
+  .client_img-box {
+    margin: -45px auto 0;
+  }
+
+  .client_img-box::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* Text center like Feane */
+  .client_box h6,
+  .client_box span {
+    text-align: center;
+    display: block;
+  }
+
+  /* Arrow buttons stay bottom & centered */
+  .carousel_btn-box {
+    margin-top: 35px;
+  }
+}
+
+
+
+/* FOOTER */
+.feane-footer {
+  background: #222831;
+  color: #ffffff;
+  padding: 70px 0 30px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.footer-logo {
+  font-family: 'Dancing Script', cursive;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.feane-footer p {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.feane-footer i {
+  margin-right: 8px;
+  color: #ffc107;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  margin-top: 20px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: #ffffff;
+  color: #222831;
+  border-radius: 50%;
+  margin: 0 5px;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  background: #ffc107;
+  color: #ffffff;
+  transform: translateY(-5px);
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 40px;
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer-title,
+  .footer-logo {
+    text-align: center;
+  }
+
+  .feane-footer p {
+    text-align: center;
+  }
+}
+
+/* GLOBAL RESPONSIVE IMAGE HOVER EFFECT */
+.img-hover {
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-hover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
