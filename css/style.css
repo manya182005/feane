@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #000;
+}
+
+.navbar-brand {
+  font-family: 'Dancing Script', cursive;
+  font-size: 32px;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://themewagon.github.io/feane/images/hero-bg.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+/* Offers */
+.offer-box {
+  background: #222831;
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.offer-box img {
+  width: 120px;
+  margin-right: 20px;
+}
+
+.offer-box h3 span {
+  font-size: 18px;
+}
+
+/* Menu */
+.menu-card {
+  background: #f1f2f3;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.menu-card img {
+  width: 150px;
+  margin-bottom: 15px;
+}
+
+.menu-card span {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffbe33;
+}
+
+/* Footer */
+.footer {
+  background: #222831;
+}
